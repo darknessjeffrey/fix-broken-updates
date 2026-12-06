@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Made by Lucifer
+# Telegram: @LuciferXFighter
 # fix-broken-updates
 # Problem: system updates fail with apt/dpkg errors
 # ("dpkg was interrupted", "unmet dependencies", "could not get lock", ...).
